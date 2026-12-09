@@ -1,6 +1,6 @@
 # 新书创作
 
-作者指定定稿归档、批量收章、替换已归档正文或核对正式版本时，使用[正文章节归档](.agents/skills/xinshu-chapter-archive/SKILL.md)。下一章从正式清单取作者采用稿。
+作者发给归档对话的陆衡完整章节直接收为正式稿，同章以后发版本替换。处理单章、批量收章、替换已归档正文或核对正式版本时，使用[正文章节归档](.agents/skills/xinshu-chapter-archive/SKILL.md)。下一章从正式清单取作者采用稿。
 
 作者要从零开书时，依次读取 `.agents/skills/xinshu-scan/SKILL.md`、`.agents/skills/xinshu-idea/SKILL.md`、`.agents/skills/xinshu-title/SKILL.md`。只问一个环节时，直接从对应入口开始。
 

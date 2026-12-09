@@ -19,6 +19,63 @@
         "FBK-20261209-003",
         "FBK-20261209-004"
       ]
+    },
+    {
+      "number": 2,
+      "title": "四十分买条命？",
+      "path": "正文/第02章_四十分买条命？.md",
+      "source": "2026-12-09 作者随第三至第五章合稿发送的聊天正文，自第二章章题至邵平选路的末句。",
+      "source_encoding": "章题起至末句闭引号止，UTF-8，无 BOM，保留段间空行，无尾换行。",
+      "source_sha256": "4bb690895e1ee6b0d764cb04fe929eb0f64fa92c8ed98b5fd5b9d520681ffd20",
+      "sha256": "4bb690895e1ee6b0d764cb04fe929eb0f64fa92c8ed98b5fd5b9d520681ffd20",
+      "archived_on": "2026-12-09",
+      "version": "versions/2026-12-09_第02至05章归档.md",
+      "feedback_ids": [
+        "FBK-20261208-001",
+        "FBK-20261208-004",
+        "FBK-20261208-005",
+        "FBK-20261208-006"
+      ],
+      "feedback_summary_status": "本章修改汇总待补"
+    },
+    {
+      "number": 3,
+      "title": "留院观察",
+      "path": "正文/第03章_留院观察.md",
+      "source": "2026-12-09 作者随第二章发送的附件 Pasted text.txt（第三至第五章合稿），取其中第三章。",
+      "source_encoding": "原件摘要取完整附件字节。正式文件取所属章的 UTF-8 字节，移除章间分隔行及两侧空行，保留第五章原件尾换行。",
+      "source_sha256": "c748bddbe22a9a7382dc30f99cfe40d91f24e5dcbcee62f85c88fd9cbc91392e",
+      "sha256": "8f03b3eb5b21d4b07497766f97b59fa243c2c9e720bd1114b32ff9f042d22f64",
+      "archived_on": "2026-12-09",
+      "version": "versions/2026-12-09_第02至05章归档.md",
+      "feedback_ids": [],
+      "feedback_summary_status": "本章修改汇总待补"
+    },
+    {
+      "number": 4,
+      "title": "换一个来",
+      "path": "正文/第04章_换一个来.md",
+      "source": "2026-12-09 作者随第二章发送的附件 Pasted text.txt（第三至第五章合稿），取其中第四章。",
+      "source_encoding": "原件摘要取完整附件字节。正式文件取所属章的 UTF-8 字节，移除章间分隔行及两侧空行，保留第五章原件尾换行。",
+      "source_sha256": "c748bddbe22a9a7382dc30f99cfe40d91f24e5dcbcee62f85c88fd9cbc91392e",
+      "sha256": "1cd5cf793e84b1f0a5559d453bcca4e8ab080f094068ca5203f0361aab298ea7",
+      "archived_on": "2026-12-09",
+      "version": "versions/2026-12-09_第02至05章归档.md",
+      "feedback_ids": [],
+      "feedback_summary_status": "本章修改汇总待补"
+    },
+    {
+      "number": 5,
+      "title": "谁来点头",
+      "path": "正文/第05章_谁来点头.md",
+      "source": "2026-12-09 作者随第二章发送的附件 Pasted text.txt（第三至第五章合稿），取其中第五章。",
+      "source_encoding": "原件摘要取完整附件字节。正式文件取所属章的 UTF-8 字节，移除章间分隔行及两侧空行，保留第五章原件尾换行。",
+      "source_sha256": "c748bddbe22a9a7382dc30f99cfe40d91f24e5dcbcee62f85c88fd9cbc91392e",
+      "sha256": "f738f5345a49dde136b66293dc93fa0407ea7e637a2a9a63c7107f7dfe57d1ef",
+      "archived_on": "2026-12-09",
+      "version": "versions/2026-12-09_第02至05章归档.md",
+      "feedback_ids": [],
+      "feedback_summary_status": "本章修改汇总待补"
     }
   ]
 }
