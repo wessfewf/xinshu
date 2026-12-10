@@ -9,9 +9,9 @@ description: 按作者已采用的原创事件纲写中文男频悬疑无限流�
 
 ## 陆衡这本书的正文约定
 
-新写正文默认一句一段，对白单独起行。环境、外貌和神态只留能触发判断或动作的细节。少用形容词，优先写动词和具体物件。遇到对峙、威胁、反呛或迫近的危险，让冲突尽早落到人物眼前要办的事上，对照《全球死考》的开篇节奏。
+新写正文默认一句一段，对白单独起行。环境、外貌和神态只留能触发判断或动作的细节。少用形容词，优先写动词和具体物件。遇到对峙、威胁、反呛或迫近的危险，让冲突尽早落到人物眼前要办的事上，对照《全球死考》的开篇节奏。章节篇幅与字数统计统一计入正文汉字、数字与标点，不含章题与空行空白。
 
-按落笔位置查：[短段与对白分行](references/review.md#short-paragraphs) · [环境、外貌和神态的取舍](references/dread.md#functional-detail) · [形容词、动词与物件](references/review.md#concrete-wording) · [对峙、反呛与危机的节奏](references/scene.md#conflict-pressure)。
+按落笔位置查：[短段与对白分行](references/review.md#short-paragraphs) · [环境、外貌和神态的取舍](references/dread.md#functional-detail) · [形容词、动词与物件](references/review.md#concrete-wording) · [对峙、反呛与危机的节奏](references/scene.md#conflict-pressure) · [字数统计口径](references/review.md#word-count)。
 
 ## 按当前问题选一页
 

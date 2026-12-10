@@ -28,6 +28,6 @@ description: 为中文男频悬疑无限流做拆书研究、原创事件规划�
 | 多队同时行动、交接没人肯接、消息晚到、支线何时切回来 | [多线会合与任务交接](references/parallel.md) |
 | 换了三次场地还是同一关、上一关赢完下一关从哪起 | [换掉重复的决定](references/serial.md#unit-variety) · [给下一关找来由](references/serial.md#unit-handoff) |
 | 总谜打算分几卷解，这一卷先证实什么 | [给本卷一个能兑现的答案](references/serial.md#series-mystery) |
-| 作者知道幕后是谁，当前章纲该交给执笔者多少 | [事件纲里分清底牌与眼前所见](references/episode.md#author-handoff) |
+| 作者知道幕后是谁或刚对照原书讨论过，当前章纲怎样独立交给执笔者且不写穿、不写串 | [事件纲里分清底牌与独立交接](references/episode.md#author-handoff) |
 
 需要查证来源或许可时读[方法出处](references/sources.md)。
