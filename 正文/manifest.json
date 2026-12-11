@@ -232,6 +232,24 @@
                                           ],
                          "feedback_summary_status":  "按 SKL-20261211-002 实时记账规范直接收净稿归档，关联已生效的 FBK-20261210-002、FBK-20261210-004 与 FBK-20261211-010。",
                          "sha256":  "b5737d3ff9de5cf94d8840b4dae6b5bf984da8ecf31950d701a662e89505e8a4"
+                     },
+                     {
+                         "number":  13,
+                         "title":  "还有一幅画？",
+                         "path":  "正文/第13章_还有一幅画？.md",
+                         "source":  "2026-12-11 作者在归档对话发送的第十三章完整净正文及随附《本章作者反馈归档卡》。",
+                         "source_encoding":  "从 Markdown 章题开头至末句叹号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "f1e913d3b1c65e63aad0c297c8b8818954dc6c37c0a44b254525e3c93da48ce8",
+                         "archived_on":  "2026-12-11",
+                         "version":  "versions/2026-12-11_第13章归档.md",
+                         "feedback_ids":  [
+                                              "FBK-20261210-002",
+                                              "FBK-20261210-004",
+                                              "FBK-20261211-008",
+                                              "FBK-20261211-012"
+                                          ],
+                         "feedback_summary_status":  "已按 SKL-20261211-005 补记随章反馈归档卡为 FBK-20261211-012 并回填本章正式归档版本。",
+                         "sha256":  "f1e913d3b1c65e63aad0c297c8b8818954dc6c37c0a44b254525e3c93da48ce8"
                      }
                  ]
 }
