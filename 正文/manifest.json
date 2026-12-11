@@ -42,34 +42,20 @@
       "number": 2,
       "title": "讲规矩也有分拿？",
       "path": "正文/第02章_讲规矩也有分拿？.md",
-      "source": "作者授权在 daf6870a83c275c6807922e5da4c44278375c702 的五章正文上重分章、重取题名。",
-      "source_commit": "daf6870a83c275c6807922e5da4c44278375c702",
-      "source_parts": [
-        {
-          "path": "正文/第02章_四十分买条命？.md",
-          "chapter_sha256": "4bb690895e1ee6b0d764cb04fe929eb0f64fa92c8ed98b5fd5b9d520681ffd20",
-          "from": "一个穿蓝白校服的女生突然哭出声。",
-          "through": "“上面还是下面，你先说。”"
-        },
-        {
-          "path": "正文/第03章_留院观察.md",
-          "chapter_sha256": "8f03b3eb5b21d4b07497766f97b59fa243c2c9e720bd1114b32ff9f042d22f64",
-          "from": "表盘红字跳到 00:00。",
-          "through": "“你先说。”"
-        }
-      ],
-      "source_encoding": "原件摘要为上版五章各剔除章题及其后一处空行，以两个 LF 顺接的 UTF-8 正文。分章后按同一口径拼合复原。",
-      "source_sha256": "8e544cde9c30d846358dedf18f24b628bf0d89252dbf6f1b35516b548f489dcd",
-      "archived_on": "2026-12-09",
-      "version": "versions/2026-12-09_前五章重分章.md",
+      "source": "2026-12-11 作者在归档对话发送的第二、四、六章强化分值校准定稿及修改汇总，以 9863f282 现行正式第二章为底本校准 2 处 15 分基础身体强化台词。",
+      "source_encoding": "从 Markdown 章题开头至末句闭引号止，保留标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+      "source_sha256": "59f1a61e9d64281c98f3487a1a1ed67e182185b230e09a99bd2ee404dc72a008",
+      "archived_on": "2026-12-11",
+      "version": "versions/2026-12-11_第02_04_06章强化分值校准替换.md",
       "feedback_ids": [
         "FBK-20261208-004",
         "FBK-20261208-005",
         "FBK-20261208-006",
-        "FBK-20261209-005"
+        "FBK-20261209-005",
+        "FBK-20261210-006"
       ],
-      "feedback_summary_status": "对应原第二至第五章的 Gemini 汇总待补。",
-      "sha256": "39a67b6b97b33e1f73bc8968f225e5779f0f64c5d7eb62c919aeeb4ecfc80117"
+      "feedback_summary_status": "本次 15 分强化校准汇总已核对回填 FBK-20261210-006；原第二至第五章历史 Gemini 汇总仍待补。",
+      "sha256": "59f1a61e9d64281c98f3487a1a1ed67e182185b230e09a99bd2ee404dc72a008"
     },
     {
       "number": 3,
@@ -105,31 +91,17 @@
       "number": 4,
       "title": "谁说这里是五层？",
       "path": "正文/第04章_谁说这里是五层？.md",
-      "source": "作者授权在 daf6870a83c275c6807922e5da4c44278375c702 的五章正文上重分章、重取题名。",
-      "source_commit": "daf6870a83c275c6807922e5da4c44278375c702",
-      "source_parts": [
-        {
-          "path": "正文/第04章_换一个来.md",
-          "chapter_sha256": "1cd5cf793e84b1f0a5559d453bcca4e8ab080f094068ca5203f0361aab298ea7",
-          "from": "陆衡收回目光，看向当班窗口。",
-          "through": "邵平依旧站在上方的探视门前，没有动。"
-        },
-        {
-          "path": "正文/第05章_谁来点头.md",
-          "chapter_sha256": "f738f5345a49dde136b66293dc93fa0407ea7e637a2a9a63c7107f7dfe57d1ef",
-          "from": "表盘跳到 04:53。",
-          "through": "“你接应楼梯口，我先带人压过去！”"
-        }
-      ],
-      "source_encoding": "原件摘要为上版五章各剔除章题及其后一处空行，以两个 LF 顺接的 UTF-8 正文。分章后按同一口径拼合复原。",
-      "source_sha256": "8e544cde9c30d846358dedf18f24b628bf0d89252dbf6f1b35516b548f489dcd",
-      "archived_on": "2026-12-09",
-      "version": "versions/2026-12-09_前五章重分章.md",
+      "source": "2026-12-11 作者在归档对话发送的第二、四、六章强化分值校准定稿及修改汇总，以 9863f282 现行正式第四章为底本校准 1 处 15 分基础身体强化台词。",
+      "source_encoding": "从 Markdown 章题开头至末句闭引号止，保留原有 LF 及段间空行。UTF-8，无 BOM，无尾换行。",
+      "source_sha256": "6975913bbeab0ad6d334113b181c16f427f5f98149ade319e3104a72dd560b4a",
+      "archived_on": "2026-12-11",
+      "version": "versions/2026-12-11_第02_04_06章强化分值校准替换.md",
       "feedback_ids": [
-        "FBK-20261209-005"
+        "FBK-20261209-005",
+        "FBK-20261210-006"
       ],
-      "feedback_summary_status": "对应原第二至第五章的 Gemini 汇总待补。",
-      "sha256": "c0f050d8ad3a2693f775b144e7c49c8d4b6b81194765d17df91c038a1d0b479c"
+      "feedback_summary_status": "本次 15 分强化校准汇总已核对回填 FBK-20261210-006；原第二至第五章历史 Gemini 汇总仍待补。",
+      "sha256": "6975913bbeab0ad6d334113b181c16f427f5f98149ade319e3104a72dd560b4a"
     },
     {
       "number": 5,
@@ -159,18 +131,20 @@
       "number": 6,
       "title": "连喘口气的工夫都不给？",
       "path": "正文/第06章_连喘口气的工夫都不给？.md",
-      "source": "2026-12-10 作者在归档对话直接发送的第六章完整定稿聊天正文，自章题起至末句“谁也不知道第二轮任务是什么。”止。",
+      "source": "2026-12-11 作者在归档对话发送的第二、四、六章强化分值校准定稿及完整修改汇总，以 99d51d5 正式第六章为底本校准 1 处（两句）15 分基础身体强化台词。",
       "source_encoding": "从 Markdown 章题开头至末句句号止，保留原有 LF 及段间空行。UTF-8，无 BOM，无尾换行。",
-      "source_sha256": "20b17717345d2400317494736f02fbf3c052def4054fd186756d9163676065ad",
-      "archived_on": "2026-12-10",
-      "version": "versions/2026-12-10_第06章归档.md",
+      "source_sha256": "a74db6ed0d2eda5f0315bbb164e4b861c77591fb0c267011fa0e0821935196f7",
+      "archived_on": "2026-12-11",
+      "version": "versions/2026-12-11_第02_04_06章强化分值校准替换.md",
       "feedback_ids": [
         "FBK-20261210-001",
         "FBK-20261210-002",
-        "FBK-20261210-003"
+        "FBK-20261210-003",
+        "FBK-20261210-006",
+        "FBK-20261211-001"
       ],
-      "feedback_summary_status": "已核对 FBK-20261210-001 第六章积分结算、回填 FBK-20261210-002 第六章术语采用情况，并据随稿说明登记入狱年限与全书同步（FBK-20261210-003）；本章完整修改汇总待补。",
-      "sha256": "20b17717345d2400317494736f02fbf3c052def4054fd186756d9163676065ad"
+      "feedback_summary_status": "已核齐第六章前两轮及本轮 15 分强化校准全部作者修改汇总（见 FBK-20261210-001/002/003/006 及 FBK-20261211-001）。",
+      "sha256": "a74db6ed0d2eda5f0315bbb164e4b861c77591fb0c267011fa0e0821935196f7"
     }
   ]
 }
