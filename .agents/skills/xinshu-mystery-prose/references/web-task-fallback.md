@@ -27,7 +27,7 @@
 
 【第一步：全量读取基线与热语感材料（缺一不可）】
 1. 完整读取 `当前创作快照.md` 及上一章正式正文 `正文/第XX章_XXX.md` 全文（严格延续上一章的人物口吻、短句节奏与末段动作）；
-2. 完整读取 `.agents/skills/xinshu-mystery-prose/SKILL.md` 及 `references/review.md`、`dread.md`、`voice.md`、`scene.md`、`clue.md`、`ending.md`；
+2. 完整读取 `.agents/skills/xinshu-mystery-prose/SKILL.md` 及 `references/review.md`、`dread.md`、`voice.md`、`scene.md`、`clue.md`、`ending.md`（写新章首稿严禁读取 `sources.md` 与 `docs/arc-cards/` 底牌卡，死守当章知情上限）；
 3. 读取 `docs/creative-feedback-log/README.md` 末尾最新的 2 条正文反馈记录，避开已纠正的机械反问与长定语问题。
 
 【第二步：按下方交接包写出本章完整净正文】
