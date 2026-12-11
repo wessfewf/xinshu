@@ -173,91 +173,96 @@
                          "number":  9,
                          "title":  "跑还是打？",
                          "path":  "正文/第09章_跑还是打？.md",
-                         "source":  "2026-12-11 作者在归档对话发送的第四章替换稿及第七至九章定稿，取其中第九章完整净正文。",
-                         "source_encoding":  "从 Markdown 章题开头至末句叹号止，保留原有 LF 及段间空行。UTF-8，无 BOM，无尾换行。",
-                         "source_sha256":  "6a7aac32a43c6f8c744b5903dff9d62f15e29bff7893da5ddaaca7458b722fdc",
+                         "source":  "2026-12-11 作者发来第 09—13 章通读审读优化方案，按既定指令直接在仓库修订入库（FBK-20261211-015）。",
+                         "source_encoding":  "从 Markdown 章题开头至末句叹号止，统一标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "1ef0c6c77deb6ceebb5d01542e1bfee5b066bf0809e864146849967d057f3584",
                          "archived_on":  "2026-12-11",
-                         "version":  "versions/2026-12-11_第04及07至09章归档.md",
+                         "version":  "versions/2026-12-11_第09至13章审读优化替换.md",
                          "feedback_ids":  [
                                               "FBK-20261210-002",
                                               "FBK-20261210-004",
                                               "FBK-20261210-006",
                                               "FBK-20261211-004",
-                                              "FBK-20261211-005"
+                                              "FBK-20261211-005",
+                                              "FBK-20261211-015"
                                           ],
-                         "feedback_summary_status":  "已按实时记账规范回填 FBK-20261210-002、FBK-20261211-004 及 FBK-20261211-005。",
-                         "sha256":  "6a7aac32a43c6f8c744b5903dff9d62f15e29bff7893da5ddaaca7458b722fdc"
+                         "feedback_summary_status":  "已回填 FBK-20261211-015（第 09—13 章实战物理因果、尖啸时间账、陆衡冷硬台词及第十三章新鲜女尸画“青灰的脸”承重伏笔优化均已核齐，全 13 章 lint_chapter.py 0 违规 0 提示）。",
+                         "sha256":  "1ef0c6c77deb6ceebb5d01542e1bfee5b066bf0809e864146849967d057f3584"
                      },
                      {
                          "number":  10,
                          "title":  "一头就值一分？",
                          "path":  "正文/第10章_一头就值一分？.md",
-                         "source":  "2026-12-11 作者通过额度应急模式（网页版 Task 零掉质专用指令壳）生成并在执笔对话直接发送归档的第十章完整净正文。",
-                         "source_encoding":  "从 Markdown 章题开头至末句闭引号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
-                         "source_sha256":  "7757b9a366765900d1d91d566636056f486396077b4110dbed6e28667c702454",
+                         "source":  "2026-12-11 作者发来第 09—13 章通读审读优化方案，按既定指令直接在仓库修订入库（FBK-20261211-015）。",
+                         "source_encoding":  "从 Markdown 章题开头至末句闭引号止，统一标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "e865bcb58aabed5033a2a0e99de8bc80ec0eef03197c7587a9e81a7720c16b60",
                          "archived_on":  "2026-12-11",
-                         "version":  "versions/2026-12-11_第10章归档.md",
+                         "version":  "versions/2026-12-11_第09至13章审读优化替换.md",
                          "feedback_ids":  [
                                               "FBK-20261210-001",
                                               "FBK-20261210-002",
                                               "FBK-20261210-004",
                                               "FBK-20261210-006",
-                                              "FBK-20261211-007"
+                                              "FBK-20261211-007",
+                                              "FBK-20261211-015"
                                           ],
-                         "feedback_summary_status":  "已按实时记账规范回填 FBK-20261210-001（1.0 分击杀拆账与三分止血药消耗）及 FBK-20261211-007（网页版 Task 指令壳首战一次零违规通过）。",
-                         "sha256":  "7757b9a366765900d1d91d566636056f486396077b4110dbed6e28667c702454"
+                         "feedback_summary_status":  "已回填 FBK-20261211-015（第 09—13 章实战物理因果、尖啸时间账、陆衡冷硬台词及第十三章新鲜女尸画“青灰的脸”承重伏笔优化均已核齐，全 13 章 lint_chapter.py 0 违规 0 提示）。",
+                         "sha256":  "e865bcb58aabed5033a2a0e99de8bc80ec0eef03197c7587a9e81a7720c16b60"
                      },
                      {
                          "number":  11,
                          "title":  "三条路",
                          "path":  "正文/第11章_三条路.md",
-                         "source":  "2026-12-11 作者在归档对话直接发送的第十一章完整净正文。",
-                         "source_encoding":  "从 Markdown 章题开头至末句闭引号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
-                         "source_sha256":  "e4daf6fc07b3a48d6e1ab26ebc865e0c2e594d9bcf2764ab4b24b8a4c1a0a21f",
+                         "source":  "2026-12-11 作者发来第 09—13 章通读审读优化方案，按既定指令直接在仓库修订入库（FBK-20261211-015）。",
+                         "source_encoding":  "从 Markdown 章题开头至末句闭引号止，统一标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "46c5ec66640f052c83b86c4155987ea1cf92eee5497a4381bbad24200ca85d67",
                          "archived_on":  "2026-12-11",
-                         "version":  "versions/2026-12-11_第11章归档.md",
+                         "version":  "versions/2026-12-11_第09至13章审读优化替换.md",
                          "feedback_ids":  [
                                               "FBK-20261210-002",
                                               "FBK-20261210-004",
-                                              "FBK-20261211-010"
+                                              "FBK-20261211-010",
+                                              "FBK-20261211-015"
                                           ],
-                         "feedback_summary_status":  "已按实时记账规范回填 FBK-20261211-010（正压洁净区／负压保藏区／病理实验区全中文工程钢牌与罗屿生物竞赛保送背景落账）。",
-                         "sha256":  "e4daf6fc07b3a48d6e1ab26ebc865e0c2e594d9bcf2764ab4b24b8a4c1a0a21f"
+                         "feedback_summary_status":  "已回填 FBK-20261211-015（第 09—13 章实战物理因果、尖啸时间账、陆衡冷硬台词及第十三章新鲜女尸画“青灰的脸”承重伏笔优化均已核齐，全 13 章 lint_chapter.py 0 违规 0 提示）。",
+                         "sha256":  "46c5ec66640f052c83b86c4155987ea1cf92eee5497a4381bbad24200ca85d67"
                      },
                      {
                          "number":  12,
                          "title":  "病理实验区",
                          "path":  "正文/第12章_病理实验区.md",
-                         "source":  "2026-12-11 作者在归档对话直接发送的第十二章完整净正文。",
-                         "source_encoding":  "从 Markdown 章题开头至末句闭引号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
-                         "source_sha256":  "b5737d3ff9de5cf94d8840b4dae6b5bf984da8ecf31950d701a662e89505e8a4",
+                         "source":  "2026-12-11 作者发来第 09—13 章通读审读优化方案，按既定指令直接在仓库修订入库（FBK-20261211-015）。",
+                         "source_encoding":  "从 Markdown 章题开头至末句闭引号止，统一标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "989fc3e9904df4842744039d57af545b88d4bd78ae0cec3debd8bda17570c083",
                          "archived_on":  "2026-12-11",
-                         "version":  "versions/2026-12-11_第12章归档.md",
+                         "version":  "versions/2026-12-11_第09至13章审读优化替换.md",
                          "feedback_ids":  [
                                               "FBK-20261210-002",
                                               "FBK-20261210-004",
-                                              "FBK-20261211-010"
+                                              "FBK-20261211-010",
+                                              "FBK-20261211-015"
                                           ],
-                         "feedback_summary_status":  "按 SKL-20261211-002 实时记账规范直接收净稿归档，关联已生效的 FBK-20261210-002、FBK-20261210-004 与 FBK-20261211-010。",
-                         "sha256":  "b5737d3ff9de5cf94d8840b4dae6b5bf984da8ecf31950d701a662e89505e8a4"
+                         "feedback_summary_status":  "已回填 FBK-20261211-015（第 09—13 章实战物理因果、尖啸时间账、陆衡冷硬台词及第十三章新鲜女尸画“青灰的脸”承重伏笔优化均已核齐，全 13 章 lint_chapter.py 0 违规 0 提示）。",
+                         "sha256":  "989fc3e9904df4842744039d57af545b88d4bd78ae0cec3debd8bda17570c083"
                      },
                      {
                          "number":  13,
                          "title":  "还有一幅画？",
                          "path":  "正文/第13章_还有一幅画？.md",
-                         "source":  "2026-12-11 作者在归档对话发送的第十三章完整净正文及随附《本章作者反馈归档卡》。",
-                         "source_encoding":  "从 Markdown 章题开头至末句叹号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
-                         "source_sha256":  "f1e913d3b1c65e63aad0c297c8b8818954dc6c37c0a44b254525e3c93da48ce8",
+                         "source":  "2026-12-11 作者发来第 09—13 章通读审读优化方案，按既定指令直接在仓库修订入库（FBK-20261211-015）。",
+                         "source_encoding":  "从 Markdown 章题开头至末句叹号止，统一标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "14e51c695f69001dc90cf4f76d4250f7548e406aaa99cb81d81cfb857822f73e",
                          "archived_on":  "2026-12-11",
-                         "version":  "versions/2026-12-11_第13章归档.md",
+                         "version":  "versions/2026-12-11_第09至13章审读优化替换.md",
                          "feedback_ids":  [
                                               "FBK-20261210-002",
                                               "FBK-20261210-004",
                                               "FBK-20261211-008",
-                                              "FBK-20261211-012"
+                                              "FBK-20261211-012",
+                                              "FBK-20261211-015"
                                           ],
-                         "feedback_summary_status":  "已按 SKL-20261211-005 补记随章反馈归档卡为 FBK-20261211-012 并回填本章正式归档版本。",
-                         "sha256":  "f1e913d3b1c65e63aad0c297c8b8818954dc6c37c0a44b254525e3c93da48ce8"
+                         "feedback_summary_status":  "已回填 FBK-20261211-015（第 09—13 章实战物理因果、尖啸时间账、陆衡冷硬台词及第十三章新鲜女尸画“青灰的脸”承重伏笔优化均已核齐，全 13 章 lint_chapter.py 0 违规 0 提示）。",
+                         "sha256":  "14e51c695f69001dc90cf4f76d4250f7548e406aaa99cb81d81cfb857822f73e"
                      }
                  ]
 }
