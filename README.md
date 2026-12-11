@@ -9,8 +9,8 @@
 | 对话窗口 | 核心职责与读写边界 | 主管入口 |
 | --- | --- | --- |
 | **创作主对话** | 通读整场副本先交《底牌与承重墙卡》→ 按五章出「原书对照＋独立本书锚点」→ 中途改设定做**双向承重墙巡检** → 剥离原书发《单章开写交接包》与审稿；实时登记规划类 [FBK](docs/creative-feedback-log/README.md) / [SKL](docs/skill-change-log/README.md)，**不写小说正文、不直接改 `正文/`** | [专题路由](专题路由.md) · [情节规划](.agents/skills/xinshu-mystery-plot/SKILL.md) |
-| **正文执笔对话** | 仅读正式前文、[当前创作快照](当前创作快照.md) 与剥离原书的交接包写单章净正文（或按指令只动指定范围定点改稿），定稿附单独的《作者修改汇总》；**全程隔离参考书防写串** | [正文与审读](.agents/skills/xinshu-mystery-prose/SKILL.md) |
-| **归档对话** | 接收正式定稿章节与修改汇总，保真写入 `正文/`（新章入库或同章替换），唯一重建 `正文/manifest.json`、`汇编/当前正文.md`、`当前创作快照.md` 与 `versions/`，回填 FBK 并做 GitHub 远端读回核验 | [正文章节归档](.agents/skills/xinshu-chapter-archive/SKILL.md) |
+| **正文执笔对话** | 仅读正式前文、[当前创作快照](当前创作快照.md) 与剥离原书的交接包写单章完整净正文（或按指令只动指定范围定点改稿，不再输出《作者修改汇总》）；收到作者意见实时登记 [FBK](docs/creative-feedback-log/README.md) / [SKL](docs/skill-change-log/README.md) 并按时落实；**全程隔离参考书防写串** | [正文与审读](.agents/skills/xinshu-mystery-prose/SKILL.md) |
+| **归档对话** | 接收正式定稿章节，保真写入 `正文/`（新章入库或同章替换），唯一重建 `正文/manifest.json`、`汇编/当前正文.md`、`当前创作快照.md` 与 `versions/`，回填已登记 FBK 的归档版本并做 GitHub 远端读回核验 | [正文章节归档](.agents/skills/xinshu-chapter-archive/SKILL.md) |
 
 ## 二、从零开书立项工具（扫榜 · 选题 · 书名包装）
 
