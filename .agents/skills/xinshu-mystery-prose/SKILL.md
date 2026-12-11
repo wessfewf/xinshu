@@ -11,12 +11,17 @@ description: 按创作主对话发来的独立《单章开写交接包》写中�
 
 新写正文默认一句一段，对白单独起行。环境、外貌和神态只留能触发判断或动作的细节。严守[刮定语四条硬红线](references/review.md#concrete-wording)：单名词前禁叠双定语（禁 `A、B的C` 长定语串），新怪物或新物件出场禁贴全身静态外貌单（硬度、盲区、材质拆进交手或触碰动作里逐拍露出），砍净评语词与不合现场光速的微距修饰，交稿前逐句刮除多余“的”字修饰。遇到对峙、威胁、反呛或迫近的危险，让冲突尽早落到人物眼前要办的事上，沿用已归档开篇章节快切直给的节奏。全书体系表述统一使用“末日游戏”（游戏、玩家、任务、关卡、候场厅等，严禁出现“考试、死考、考生、考题、考场、候考”），怪物统一称“丧尸”（严禁出现“异种”）；陆衡蒙冤入狱时长统一为“两年半”；暂不设单章字数硬指标。
 
-按落笔位置查：[短段与对白分行](references/review.md#short-paragraphs) · [环境、外貌和神态的取舍](references/dread.md#functional-detail) · [形容词、动词与物件](references/review.md#concrete-wording) · [对峙、反呛与危机的节奏](references/scene.md#conflict-pressure)。
+按落笔位置查：[短段与对白分行](references/review.md#short-paragraphs) · [环境、外貌和神态的取舍](references/dread.md#functional-detail) · [形容词、动词与物件](references/review.md#concrete-wording) · [对峙、反呛与危机的节奏](references/scene.md#conflict-pressure) · [额度应急转网页版 Task](references/web-task-fallback.md)。
+
+## 额度应急模式（转交网页版 Task 顶班）
+
+当反重力用量快见底、作者提示“额度快见底／转网页版 Task”时，执笔对话**立即停止在本地直接输出整章首稿或多章重写**（且严禁调用浏览器工具操控网页），改按[网页版 Task 应急顶班规范与专用指令壳](references/web-task-fallback.md)执行：只负责将当章交接包套入【网页版 Task 零掉质专用指令壳】输出给作者复制去网页版 `Task` 跑首稿；待作者粘回定稿净正文后，仅用本地脚本执行定点微调与就地归档推送。
 
 ## 按当前问题选一页
 
 | 写到哪里卡住了 | 直接读 |
 | --- | --- |
+| 反重力额度快见底，需转交网页版 Task 写新章首稿或跑多章体检且不掉质量 | [额度应急机制与专用指令壳](references/web-task-fallback.md) |
 | 证词是真的，谁把意思听错了？读者现在该知道屋里有什么吗？ | [视角与线索呈现](references/clue.md) |
 | 同一种声音出现几次；人站在一起，却说不清谁能先碰到伤者 | [恐惧与现场动作](references/dread.md) |
 | 几个人轮流交代情况；两个同伴替第三人争论；拒绝说话的人怎么才肯开口 | [对白与人物声音](references/voice.md) |
