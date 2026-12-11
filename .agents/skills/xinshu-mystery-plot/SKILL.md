@@ -18,7 +18,7 @@ description: 为中文男频悬疑无限流做副本底牌与承重墙前置拆�
 | 遇到的任务或症状 | 直接读 |
 | --- | --- |
 | 开新副本或大改副本底盘，需先通读终局定底牌、防后文谜底脱节 | [副本底牌与承重墙前置](references/breakdown.md#arc-master-card) |
-| 按五章一批拆参考书、写独立本书锚点、核对说话者和见证人 | [拆书与方法提炼](references/breakdown.md) · [核对说话人](references/breakdown.md#speaker-credit) |
+| 按五章一批拆参考书、写独立本书锚点、换掉原书表层描红道具动作、核对说话者和见证人 | [拆书与方法提炼](references/breakdown.md) · [去描红平替与子页核验](references/breakdown.md#de-cloning) · [核对说话人](references/breakdown.md#speaker-credit) |
 | 中途改设定、换术语或调数值，需同时排查已写前文与未写后文撞车 | [双向承重墙与接缝巡检](references/episode.md#load-bearing-audit) |
 | 开一关、事件接不下去、作者要改人物的一个选择 | [副本与事件规划](references/episode.md) |
 | 揭晓太突然、两个解释都说得通、想测谜底公平性 | [线索验证与谜底](references/reveal.md) |
