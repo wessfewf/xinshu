@@ -215,6 +215,23 @@
                                           ],
                          "feedback_summary_status":  "已按实时记账规范回填 FBK-20261211-010（正压洁净区／负压保藏区／病理实验区全中文工程钢牌与罗屿生物竞赛保送背景落账）。",
                          "sha256":  "e4daf6fc07b3a48d6e1ab26ebc865e0c2e594d9bcf2764ab4b24b8a4c1a0a21f"
+                     },
+                     {
+                         "number":  12,
+                         "title":  "病理实验区",
+                         "path":  "正文/第12章_病理实验区.md",
+                         "source":  "2026-12-11 作者在归档对话直接发送的第十二章完整净正文。",
+                         "source_encoding":  "从 Markdown 章题开头至末句闭引号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "b5737d3ff9de5cf94d8840b4dae6b5bf984da8ecf31950d701a662e89505e8a4",
+                         "archived_on":  "2026-12-11",
+                         "version":  "versions/2026-12-11_第12章归档.md",
+                         "feedback_ids":  [
+                                              "FBK-20261210-002",
+                                              "FBK-20261210-004",
+                                              "FBK-20261211-010"
+                                          ],
+                         "feedback_summary_status":  "按 SKL-20261211-002 实时记账规范直接收净稿归档，关联已生效的 FBK-20261210-002、FBK-20261210-004 与 FBK-20261211-010。",
+                         "sha256":  "b5737d3ff9de5cf94d8840b4dae6b5bf984da8ecf31950d701a662e89505e8a4"
                      }
                  ]
 }
