@@ -268,29 +268,30 @@
                          "number":  14,
                          "title":  "诱饵",
                          "path":  "正文/第14章_诱饵.md",
-                         "source":  "2026-12-12 作者在归档对话发送的第十四、十五章完整净正文（第十四章首稿直过，无修改意见）。",
-                         "source_encoding":  "从 Markdown 章题开头至末句句号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
-                         "source_sha256":  "e95f7bedfc4db64199adc4e4390b80bb114d20a9d822ab51b179465b93a0f764",
+                         "source":  "2026-12-12 作者发来第 14—17 章逐字替换定向精修清单，按指令直接在仓库修订入库（FBK-20261212-004）。",
+                         "source_encoding":  "从 Markdown 章题开头至末句句号止，统一标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "12a075d68b1d10ab65c73ba2ae92a5221fbbdc4b091da817e7bf8722be4d0726",
                          "archived_on":  "2026-12-12",
-                         "version":  "versions/2026-12-12_第14至15章归档.md",
+                         "version":  "versions/2026-12-12_第14至17章审读优化替换.md",
                          "feedback_ids":  [
                                               "FBK-20261210-001",
                                               "FBK-20261210-002",
                                               "FBK-20261210-004",
-                                              "FBK-20261211-016"
+                                              "FBK-20261211-016",
+                                              "FBK-20261212-004"
                                           ],
-                         "feedback_summary_status":  "首稿直过无修改意见；已回填 FBK-20261211-016（第 14 章去描红平替与二杀 1.0 分拆账落库）。",
-                         "sha256":  "e95f7bedfc4db64199adc4e4390b80bb114d20a9d822ab51b179465b93a0f764"
+                         "feedback_summary_status":  "已回填 FBK-20261212-004（第 14—17 章视角边界、道具铺垫、动作物理空间时间账与叹号节奏定向精修均已核齐，全 17 章 lint_chapter.py 0 违规 0 提示）。",
+                         "sha256":  "12a075d68b1d10ab65c73ba2ae92a5221fbbdc4b091da817e7bf8722be4d0726"
                      },
                      {
                          "number":  15,
                          "title":  "最后一发",
                          "path":  "正文/第15章_最后一发.md",
-                         "source":  "2026-12-12 作者在归档对话发送的第十四、十五章完整净正文及随附《本章作者反馈归档卡》。",
-                         "source_encoding":  "从 Markdown 章题开头至末句句号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
-                         "source_sha256":  "2b19a4f1744b9ed931a38eb969cb9d27d32f86121de4b110ed68d475825ffcf3",
+                         "source":  "2026-12-12 作者发来第 14—17 章逐字替换定向精修清单，按指令直接在仓库修订入库（FBK-20261212-004）。",
+                         "source_encoding":  "从 Markdown 章题开头至末句句号止，统一标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "4db31620597eb3ad5a5aab51ed123d171c283e8ef06571bbb4b07019aa9e7cd4",
                          "archived_on":  "2026-12-12",
-                         "version":  "versions/2026-12-12_第14至15章归档.md",
+                         "version":  "versions/2026-12-12_第14至17章审读优化替换.md",
                          "feedback_ids":  [
                                               "FBK-20261210-002",
                                               "FBK-20261210-004",
@@ -298,48 +299,51 @@
                                               "FBK-20261211-008",
                                               "FBK-20261211-010",
                                               "FBK-20261211-016",
-                                              "FBK-20261212-001"
+                                              "FBK-20261212-001",
+                                              "FBK-20261212-004"
                                           ],
-                         "feedback_summary_status":  "已按 SKL-20261211-005 补记随章反馈归档卡为 FBK-20261212-001，并回填 FBK-20261211-010（第 15 章全中文警报与导览图【查房人】禁区）及 FBK-20261211-016。",
-                         "sha256":  "2b19a4f1744b9ed931a38eb969cb9d27d32f86121de4b110ed68d475825ffcf3"
+                         "feedback_summary_status":  "已回填 FBK-20261212-004（第 14—17 章视角边界、道具铺垫、动作物理空间时间账与叹号节奏定向精修均已核齐，全 17 章 lint_chapter.py 0 违规 0 提示）。",
+                         "sha256":  "4db31620597eb3ad5a5aab51ed123d171c283e8ef06571bbb4b07019aa9e7cd4"
                      },
                      {
                          "number":  16,
                          "title":  "先去哪边？",
                          "path":  "正文/第16章_先去哪边？.md",
-                         "source":  "2026-12-12 作者在归档对话发送的第十六章完整净正文及随附《第十六章作者反馈归档卡》。",
-                         "source_encoding":  "从 Markdown 章题开头至末句句号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
-                         "source_sha256":  "09cd05bf0348e88b82b203ef4d0dae15dc495a54674c054966d21521310ee41d",
+                         "source":  "2026-12-12 作者发来第 14—17 章逐字替换定向精修清单，按指令直接在仓库修订入库（FBK-20261212-004）。",
+                         "source_encoding":  "从 Markdown 章题开头至末句句号止，统一标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "0c307dccdffd49efadfa24eda06ed07aa2ffd418b9f4cc004c9c3f88c0343e68",
                          "archived_on":  "2026-12-12",
-                         "version":  "versions/2026-12-12_第16章归档.md",
+                         "version":  "versions/2026-12-12_第14至17章审读优化替换.md",
                          "feedback_ids":  [
                                               "FBK-20261210-002",
                                               "FBK-20261210-004",
                                               "FBK-20261211-008",
                                               "FBK-20261211-010",
-                                              "FBK-20261212-002"
+                                              "FBK-20261212-002",
+                                              "FBK-20261212-004"
                                           ],
-                         "feedback_summary_status":  "已按 SKL-20261211-005 补记随章反馈归档卡为 FBK-20261212-002 并回填本章正式归档版本。",
-                         "sha256":  "09cd05bf0348e88b82b203ef4d0dae15dc495a54674c054966d21521310ee41d"
+                         "feedback_summary_status":  "已回填 FBK-20261212-004（第 14—17 章视角边界、道具铺垫、动作物理空间时间账与叹号节奏定向精修均已核齐，全 17 章 lint_chapter.py 0 违规 0 提示）。",
+                         "sha256":  "0c307dccdffd49efadfa24eda06ed07aa2ffd418b9f4cc004c9c3f88c0343e68"
                      },
                      {
                          "number":  17,
                          "title":  "有电未必是好事",
                          "path":  "正文/第17章_有电未必是好事.md",
-                         "source":  "2026-12-12 作者在归档对话发送的第十七章完整净正文及随附《第十七章作者反馈归档卡》。",
-                         "source_encoding":  "从 Markdown 章题开头至末句叹号止，保留原有 LF 及段间单空行。UTF-8，无 BOM，无尾换行。",
-                         "source_sha256":  "3446e0ecfdc3639886632c1077c95f0ee03e86013da2c37c29bd253a8107ec7f",
+                         "source":  "2026-12-12 作者发来第 14—17 章逐字替换定向精修清单，按指令直接在仓库修订入库（FBK-20261212-004）。",
+                         "source_encoding":  "从 Markdown 章题开头至末句叹号止，统一标准单空行与 LF。UTF-8，无 BOM，无尾换行。",
+                         "source_sha256":  "8c3f7077051296afb0ac7bc568a689228c59f2c2d91b279e1e1783079d44f169",
                          "archived_on":  "2026-12-12",
-                         "version":  "versions/2026-12-12_第17章归档.md",
+                         "version":  "versions/2026-12-12_第14至17章审读优化替换.md",
                          "feedback_ids":  [
                                               "FBK-20261210-002",
                                               "FBK-20261210-004",
                                               "FBK-20261211-005",
                                               "FBK-20261211-008",
-                                              "FBK-20261212-003"
+                                              "FBK-20261212-003",
+                                              "FBK-20261212-004"
                                           ],
-                         "feedback_summary_status":  "已按 SKL-20261211-005 补记随章反馈归档卡为 FBK-20261212-003 并回填本章正式归档版本。",
-                         "sha256":  "3446e0ecfdc3639886632c1077c95f0ee03e86013da2c37c29bd253a8107ec7f"
+                         "feedback_summary_status":  "已回填 FBK-20261212-004（第 14—17 章视角边界、道具铺垫、动作物理空间时间账与叹号节奏定向精修均已核齐，全 17 章 lint_chapter.py 0 违规 0 提示）。",
+                         "sha256":  "8c3f7077051296afb0ac7bc568a689228c59f2c2d91b279e1e1783079d44f169"
                      }
                  ]
 }
